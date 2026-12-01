@@ -1,0 +1,10 @@
+.git
+.github
+.vscode
+datasets/
+*.pdf
+TraceNest-Backend/target/
+TraceNet-Frontend/node_modules/
+TraceNet-Frontend/.output/
+TraceNet-Frontend/dist/
+*.log
